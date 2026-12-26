@@ -1,0 +1,13 @@
+nome,categoria,descricao,endereco,cidade,telefone_publico,instagram,site,avaliacoes,anuncio_ativo,abertura_recente,fonte,coletado_em
+Vale Motos Elétricas,Loja de motos elétricas,Venda de motos elétricas e autopropelidos multimarcas,Rua Exemplo 100,Governador Valadares,(33) 90000-0001,@valeexemplo,exemplo.com.br,180,sim,nao,exemplo_ficticio,2026-12-24
+EletroRide Mobilidade Elétrica,Loja de veículos elétricos,Scooter elétrica e bike elétrica,Rua Exemplo 200,Governador Valadares,(33) 90000-0002,@eletrorideexemplo,,95,sim,sim,exemplo_ficticio,2026-12-24
+AutoPropelidos GV,Loja de autopropelidos,Autopropelidos e mobilidade elétrica,Rua Exemplo 300,Governador Valadares,(33) 90000-0003,,,40,nao,sim,exemplo_ficticio,2026-12-24
+Bike Center Vale,Loja de bicicletas,Bicicletas e bike elétrica,Rua Exemplo 400,Governador Valadares,(33) 90000-0004,@bikeexemplo,,220,sim,nao,exemplo_ficticio,2026-12-24
+Moto Peças Central,Loja de motopeças,Peças para motos em geral,Rua Exemplo 500,Governador Valadares,(33) 90000-0005,,,60,nao,nao,exemplo_ficticio,2026-12-24
+Oficina do Zé,Oficina,Oficina de motos,Rua Exemplo 600,Governador Valadares,,,,15,nao,nao,exemplo_ficticio,2026-12-24
+E-Move Franquia Autorizada,Loja de motos elétricas,Franquia autorizada de moto elétrica,Rua Exemplo 700,Governador Valadares,(33) 90000-0007,@emoveexemplo,exemplo.com.br,300,sim,nao,exemplo_ficticio,2026-12-24
+Supermercado Bom Preço,Supermercado,Mercado,Rua Exemplo 800,Governador Valadares,(33) 90000-0008,,,900,sim,nao,exemplo_ficticio,2026-12-24
+Vale Motos Elétricas,Loja de motos elétricas,Venda de motos elétricas,Rua Exemplo 100,Governador Valadares,(33) 90000-0001,,,180,sim,nao,exemplo_ficticio,2026-12-24
+Scooter Elétrica Rio Doce,Loja de scooter elétrica,Scooter elétrica e autopropelido,Rua Exemplo 900,Governador Valadares,(33) 90000-0009,@scooterexemplo,,25,sim,sim,exemplo_ficticio,2026-12-24
+Eletrônicos Popular,Loja de eletrônicos,Celulares e eletrônicos,Rua Exemplo 1000,Governador Valadares,(33) 90000-0010,,,140,sim,nao,exemplo_ficticio,2026-12-24
+Mobilidade Elétrica Atacado,Distribuidora,Venda no atacado para revenda de autopropelidos,Rua Exemplo 1100,Governador Valadares,(33) 90000-0011,,exemplo.com.br,80,sim,nao,exemplo_ficticio,2026-12-24
